@@ -1,0 +1,90 @@
+{
+  "editor.glyphMargin": false,
+  "workbench.iconTheme": null,
+  "explorer.confirmDelete": false,
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "glassit.alpha": 240,
+  "workbench.secondarySideBar.defaultVisibility": "hidden",
+  "python.defaultInterpreterPath": "c:\\Users\\viplo\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+  "chat.disableAIFeatures": true,
+  "files.autoSave": "afterDelay",
+  "python.linting.enabled": true,
+  "python.linting.pylintEnabled": true,
+  "python.linting.pylintArgs": [
+    "--disable=missing-docstring",
+    "--disable=missing-class-docstring",
+    "--disable=missing-function-docstring",
+    "--disable=missing-module-docstring",
+    "--disable=too-few-public-methods",
+    "--disable=invalid-name",
+  ],
+  "explorer.confirmDragAndDrop": false,
+  "security.workspace.trust.untrustedFiles": "open",
+  "ty.inlayHints.variableTypes": false,
+  "ty.inlayHints.callArgumentNames": false,
+  "ty.experimental.autoImport": true,
+  "[python]": {
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.fixAll.ruff": "explicit",
+      "source.organizeImports.ruff": "explicit",
+    },
+  },
+  "ruff.lint.enable": true,
+  "ruff.format.enable": true,
+  "vim.normalModeKeyBindings": [
+    {
+      "before": [
+        "-"
+      ],
+      "commands": [
+        "vsnetrw.open"
+      ],
+      "when": "editorLangId != vsnetrw",
+    },
+  ],
+  "zenMode.fullScreen": false,
+  "window.titleBarStyle": "custom",
+  "workbench.activityBar.location": "hidden",
+  "editor.minimap.enabled": false,
+  "workbench.tree.enableStickyScroll": false,
+  "vim.handleKeys": {
+    "<C-b>": false,
+  },
+  "vim.useSystemClipboard": true,
+  "editor.lineNumbers": "off",
+  "workbench.startupEditor": "none",
+  "repoAgent.effort": "medium",
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "editor.formatOnSave": true,
+  "js/ts.updateImportsOnFileMove.enabled": "always",
+  "json.schemaDownload.trustedDomains": {
+    "https://schemastore.azurewebsites.net/": true,
+    "https://raw.githubusercontent.com/microsoft/vscode/": true,
+    "https://raw.githubusercontent.com/devcontainers/spec/": true,
+    "https://www.schemastore.org/": true,
+    "https://json.schemastore.org/": true,
+    "https://spec.openapis.org/": true,
+    "https://json-schema.org/": true,
+    "https://developer.microsoft.com/json-schemas/": true,
+    "https://biomejs.dev": true,
+  },
+  "workbench.editorAssociations": {
+    "*.md": "vscode.markdown.editor",
+  },
+  "workbench.colorTheme": "Light 2026",
+  "security.workspace.trust.emptyWindow": false,
+  "security.workspace.trust.enabled": false,
+}
